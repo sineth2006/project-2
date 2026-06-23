@@ -4,7 +4,7 @@ module lk.ijse.project_ii {
     requires java.base;
     requires java.sql;
 
-    opens lk.ijse.project_ii to javafx.fxml;
+    opens lk.ijse.project_ii.viewController to javafx.fxml;
     opens lk.ijse.project_ii.entity to javafx.base;
-    exports lk.ijse.project_ii;
+    exports lk.ijse.project_ii.viewController;
 }
